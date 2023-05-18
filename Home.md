@@ -12,7 +12,7 @@ Then, I represented the parameters N_H, Δr, ξ, and the velocity of the outermo
 
 and considering special relativistic corrections:
 
-
+![Relativistic Time Variation, α=0](https://github.com/mattiamarzi/Black-Hole-Winds/assets/133958148/fa1240ee-3b67-4e55-9110-5f150b0b8699)
 
 In all te codes it is also possible to set the Eddington ratio λ_{Edd} and the density profile α.
 
