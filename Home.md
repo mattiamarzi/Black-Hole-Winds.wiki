@@ -8,7 +8,7 @@ In this project, assuming a density profile n(r) = n_0 (\frac{r}{r_0})^{-α}, I 
 
 Then, I represented the parameters N_H, Δr, ξ, and the velocity of the outermost (v_{top}) and innermost (v_{bottom}) parts of the wind as functions of time and for different r_0 neglecting special relativistic corrections:
 
-
+![Non Relativistic Time Variation, α=0](https://github.com/mattiamarzi/Black-Hole-Winds/assets/133958148/9d28d341-892f-4d16-856d-7dd84d7f07cc)
 
 and considering special relativistic corrections:
 
